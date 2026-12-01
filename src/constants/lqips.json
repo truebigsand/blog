@@ -29,5 +29,6 @@
   "src:content/posts/fu-wu-qi-ji-lu/images/新服务器-正面.jpg": "6b6b69433f3e322f2d",
   "src:content/posts/fu-wu-qi-ji-lu/images/新服务器-CPU.jpg": "858991b2a9aa63595b",
   "src:assets/images/logo/firefly-light.png": "000000000000000000",
-  "src:assets/images/logo/firefly-dark.png": "ffffffffffffffffff"
+  "src:assets/images/logo/firefly-dark.png": "ffffffffffffffffff",
+  "src:content/posts/csharp-reflection-and-interop/images/benchmark.png": "2e2f282627272a2d2d"
 }
