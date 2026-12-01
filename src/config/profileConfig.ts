@@ -31,12 +31,12 @@ export const profileConfig: ProfileConfig = {
 			name: "Email",
 			icon: "fa7-solid:envelope",
 			url: "mailto:truebigsand@gmail.com",
+			showName: false,
 		},
 		{
 			name: "Bilibili",
 			icon: "fa7-brands:bilibili",
 			url: "https://space.bilibili.com/",
-			showName: false,
 			showName: false,
 		},
 		{
